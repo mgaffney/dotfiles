@@ -103,6 +103,10 @@ function install_opencode() {
   install "${SCRIPTDIR}/opencode" "${HOME}/.config/opencode"
 }
 
+function install_rex() {
+  install "${SCRIPTDIR}/rex" "${HOME}/.config/rex"
+}
+
 function install_creds() {
   local -r target="${HOME}/.creds"
   mkdir -p "${target}"
@@ -144,6 +148,7 @@ function main() {
   install_less || return
   install_wget || return
   install_opencode || return
+  install_rex || return
   set_mac_defaults || return
 }
 
