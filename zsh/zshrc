@@ -279,5 +279,16 @@ if [[ -d "$HOME/.lmstudio/bin" ]]; then
 fi
 if [ -n "$REX_BIN_DIR" ]; then
     export PATH="$REX_BIN_DIR:$PATH"
+
+    # rex completions (cached; regenerated when the rex binary is newer)
+    if (( $+commands[rex] )); then
+      _rex_comp="${XDG_CACHE_HOME:-$HOME/.cache}/zsh/rex-completion.zsh"
+      if [[ ! -s "$_rex_comp" || $commands[rex] -nt "$_rex_comp" ]]; then
+        mkdir -p "${_rex_comp:h}"
+        rex --autostart=false completion zsh > "$_rex_comp" 2>/dev/null
+      fi
+      [[ -s "$_rex_comp" ]] && source "$_rex_comp"
+      unset _rex_comp
+    fi
 fi
 source /Users/mgaffney/.config/broot/launcher/bash/br
