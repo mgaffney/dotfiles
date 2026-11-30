@@ -321,6 +321,15 @@ function get_cert() {
   openssl s_client -connect ${1:?server address required}:${2:-443}  < /dev/null 2>/dev/null | openssl x509 -noout -text
 }
 
+# get_certs gets and displays the X509 certificate of the specified server and all the certificates in the servers chain.
+#
+# Arguments:
+#   Server name, a dns name. Required.
+#   Port, a port number to connect to. Optional. Default 443.
+function get_certs() {
+  openssl s_client -showcerts -connect ${1:?server address required}:${2:-443}  < /dev/null 2>/dev/null | openssl x509 -multi -noout -text
+}
+
 # Make sure doormat is running
 # doormat login -f && doormat cred-server
 claude-aws() {
