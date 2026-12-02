@@ -6,7 +6,8 @@
   },
   "diffs": {
     "wrap": "word",
-    "view": "auto"
+    "view": "auto",
+    "single": false
   },
   "scroll": {
     "speed": 3,
@@ -24,14 +25,22 @@
     "thinking": "show",
     "markdown": "rendered",
     "grouping": "auto",
-    "image_preview": false,
-    "permissions": "prompt"
+    "image_preview": true,
+    "permissions": "prompt",
+    "verbosity": "medium"
   },
   "animations": true,
   "tabs": {
-    "indicators": "numbers"
+    "indicators": "numbers",
+    "mode": "on",
+    "scope": "cwd",
+    "layout": "horizontal"
   },
   "prompt": {
     "image_preview": true
+  },
+  "terminal": {
+    "copy": "select",
+    "title": true
   }
 }
