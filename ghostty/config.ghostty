@@ -7,7 +7,7 @@ adjust-cell-height = 1
 
 # aesthetics
 theme = Selenized Dark
-macos-icon = glass
+macos-icon = official
 
 # integration
 macos-option-as-alt = true
