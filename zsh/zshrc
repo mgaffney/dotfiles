@@ -270,7 +270,7 @@ if [[ "$ZPROF" = true ]]; then
   zprof
 fi
 
-eval "$(zoxide init --cmd j zsh)"
+eval "$(zoxide init --hook prompt --cmd j zsh)"
 
 complete -o nospace -C boundary boundary
 # zvm_after_init_commands+=("bindkey '^[[A' up-line-or-search" "bindkey '^[[B' down-line-or-search")
