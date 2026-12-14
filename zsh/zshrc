@@ -76,7 +76,7 @@ function zvm_after_init() {
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
 # plugins=(brew extract tmux)
-plugins=(tmux)
+plugins=(tmux extract)
 plugins+=(zsh-vi-mode)
 
 typeset -gU fpath path
