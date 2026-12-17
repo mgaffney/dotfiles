@@ -20,6 +20,10 @@ rex.bind("ctrl+6", "pane.send_key", { key = "ctrl+shift+6" })
 rex.bind("ctrl+7", "pane.send_key", { key = "ctrl+shift+-" })
 rex.bind("ctrl+8", "pane.send_key", { key = "backspace" })
 
+
+rex.bind("ctrl+a>shift+4", "session.rename")
+rex.bind("ctrl+a>,", "client.tab.rename")
+
 -- tmux: matching bindings are already present above.
 
 -- Ghostty: no key bindings to migrate.
